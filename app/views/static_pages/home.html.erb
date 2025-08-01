@@ -1,17 +1,36 @@
 <div id="home-page">
-  <div class="w-full text-center bg-white dark:bg-gray-900 text-">
-    <header class="page-container pb-4">
-      <div class="max-w-5xl mx-auto sm:pt-16">
-        <h1 class="text-4xl sm:text-6xl text-gray-700 dark:text-gray-200 font-medium mx-auto pb-6 tracking-tighter">
-          Your <span class="text-gold-600 dark:text-gold-600">Career in Software Development</span> <span class="block font-medium">Starts With Datamonk</span>
-        </h1>
-        <div class="text-gray-600 dark:text-gray-300/80 pb-8 max-w-xl mx-auto">
-          <p class="mb-4 text-xl text-gray-500 dark:text-gray-400">Our Software Development curriculum is free and supported by a passionate open source community.</p>
-        </div>
-      </div>
+  <div class="w-full h-screen text-center bg-white flex justify-center items-center dark:bg-gray-900 text-">
+   <header class="page-container pb-36">
+  <div class="max-w-6xl mx-auto sm:pt-16 flex flex-col md:flex-row items-center justify-between gap-10">
+    
+    <!-- Left Text Section -->
+    <div class="md:w-1/2 text-center md:text-left">
+      <h1 class="text-4xl sm:text-6xl dark:text-gray-200 font-medium pb-6 tracking-tighter">
+        <span class="text-gold-600 dark:text-gold-600">Become a Job-Ready</span>
+        <span class="block font-medium">Software Developer With Datamonk</span>
+      </h1>
+      <p class="text-xl text-gray-500 dark:text-gray-400 mb-8">
+        Learn the exact skills top tech companies demand and break the "no experience → no job" loop with our course.
+      </p>
+      <%= link_to 'Start Your Career', paths_url, class: 'button button--secondary text-base' %>
+    </div>
 
-      <%= link_to 'View Full Curriculum', paths_url, class: 'button button--secondary text-base' %>
-    </header>
+    <!-- Right Image Section -->
+    <div class="md:w-1/2 relative">
+      <!-- Background Pattern -->
+      <div class="absolute -top-10 -left-10 w-72 h-72 bg-gradient-to-tr from-yellow-300 via-pink-300 to-purple-400 opacity-30 rounded-full blur-3xl z-0"></div>
+
+      <!-- Foreground Image -->
+      <img
+        src="https://www.svgrepo.com/show/278770/coding-browser.svg" 
+        alt="Developer Illustration"
+        class="relative z-10 w-full max-w-md mx-auto drop-shadow-xl"
+      />
+    </div>
+
+  </div>
+</header>
+
   </div>
 
   <%= render 'static_pages/home/how_it_works' %>

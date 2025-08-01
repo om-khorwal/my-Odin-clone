@@ -6,6 +6,7 @@ load './db/fixtures/lessons/foundation_cloud_computing.rb'
 load './db/fixtures/lessons/foundation_sqlite.rb'
 load './db/fixtures/lessons/python_backend.rb'
 load './db/fixtures/lessons/data_engineering.rb'
+load './db/fixtures/lessons/cybersecurity.rb'
 
 # === Generate UUIDs for dev only ===
 Rails::Generators.invoke('seed_uuids') if Rails.env.development?
